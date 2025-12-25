@@ -1,5 +1,3 @@
-## Introduction
-
 This document defines the business requirements, functional needs, and high-level system design for the Booking & Reservation System. It is intended to provide a clear and shared understanding between business stakeholders, consulting teams, and technical delivery teams, ensuring alignment from requirements elicitation through system conception.
 
 

@@ -1,1 +1,1 @@
-Welcome to the booking-system wiki!
+The system must allow users to book and manage reservations for available resources through a digital platform. It aims to reduce manual handling, prevent double bookings, and improve user experience and operational efficiency.

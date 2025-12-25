@@ -12,4 +12,5 @@ The primary objective of the Booking & Reservation System is to digitalize and a
 
 
 The system will support end-to-end booking management, from availability consultation to booking confirmation and post-booking management.
+
 Out of scope for the current phase includes advanced revenue management, external marketplace synchronization, and loyalty programs.
